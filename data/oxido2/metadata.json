@@ -1,0 +1,27 @@
+{
+  "scene_id": "oxido2",
+  "source_repo": "https://github.com/pauzca/Structure_From_Motion",
+  "source_image_dir": "Structure_From_Motion/oxido2",
+  "num_images": 19,
+  "colmap_reference": {
+    "type": "sparse",
+    "path": "gt_colmap/pointcloud_sparse.ply",
+    "registered_images": 19,
+    "points": 12472,
+    "observations": 71101,
+    "mean_track_length": 5.70085,
+    "mean_observations_per_image": 3742.157895,
+    "mean_reprojection_error_px": 1.001286
+  },
+  "colmap_settings": {
+    "single_camera": true,
+    "sift_use_gpu": false,
+    "sift_num_threads": 4,
+    "sift_max_image_size": 2400,
+    "sift_max_num_features": 12000,
+    "matcher": "exhaustive",
+    "exhaustive_matching_block_size": 5,
+    "mapper_ba_global_max_num_iterations": 100,
+    "mapper_ba_local_max_num_iterations": 50
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "baseline_id": "unik3d_vits_single_view",
+  "model": "lpiccinelli/unik3d-vits",
+  "source_image": "data/oxido2/images/IMG_20240604_110420.jpg",
+  "original_image_size": {
+    "width": 4160,
+    "height": 3120
+  },
+  "inference_image_size": {
+    "width": 900,
+    "height": 675
+  },
+  "resolution_level": 2,
+  "points": 100000,
+  "note": "Single-view monocular baseline. It is not a multi-view SfM reconstruction."
+}
