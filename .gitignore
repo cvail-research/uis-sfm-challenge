@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .agents/
 .codex/
+data/oxido2/baselines/unik3d_vits_eval/
